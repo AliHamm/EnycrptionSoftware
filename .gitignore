@@ -1,0 +1,30 @@
+# Compiled executables
+crypto_tool
+encryption
+
+# Object files
+*.o
+
+# Test files
+test
+test.txt
+test.enc
+test_out.txt
+test_*.txt
+test_*.enc
+
+# Temporary files
+WS
+*.tmp
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# macOS
+.DS_Store
+
